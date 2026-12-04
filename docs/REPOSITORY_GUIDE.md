@@ -52,3 +52,7 @@ There are no authenticated/private URLs. A user's drawing must never appear in s
 2. “Does the signature survive a reload or go to a server?” Inspect `Signature.vue`, `nuxt.config.ts` and the tracked server directory; distinguish drawing state from theme persistence.
 3. “Where are pen widths, colors and shortcuts defined?” Start with `app/composables/utils.ts` and `Signature.vue::options` / `defineShortcuts`.
 4. “Why does an unknown URL return 404 while icons still load?” Start with `server/middleware/public-paths.ts`, then `nuxt.config.ts` and `app/app.vue` for the canonical/schema.
+
+## Visit analytics
+
+Production visit measurement uses Cloudflare Web Analytics. See [analytics.md](analytics.md) for the property, hostname filtering, environment override, and verification.
