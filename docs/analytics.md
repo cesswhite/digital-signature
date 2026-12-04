@@ -9,3 +9,5 @@ Set `NUXT_PUBLIC_CLOUDFLARE_BEACON_TOKEN` at build time to override the property
 Verify a production page contains exactly one `static.cloudflareinsights.com/beacon.min.js` script, then open the app in a browser and confirm the hostname appears in Web Analytics after ingestion. Browser blocking and bot filtering can affect counts.
 
 Reference: https://developers.cloudflare.com/web-analytics/faq/
+
+Deployment uses Node.js 24 (pinned in `package.json`), matching the locally verified build. This replaces the discontinued Node.js 20 project setting on Vercel.
