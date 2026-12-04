@@ -1,5 +1,10 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({
+  runtimeConfig: {
+    public: {
+      cloudflareBeaconToken: 'b8832e5dee764959abba84280b938061',
+    },
+  },
   devtools: { enabled: true },
   future: {
     compatibilityVersion: 4,
